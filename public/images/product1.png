@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="350" viewBox="0 0 350 350">
+  <rect width="350" height="350" fill="#f5f5f5"/>
+  <circle cx="175" cy="175" r="100" fill="#FF8000" opacity="0.3"/>
+  <text x="175" y="190" text-anchor="middle" font-size="80">👕</text>
+</svg>
